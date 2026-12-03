@@ -1,3 +1,4 @@
+//every test needs to log in, and this code is for the login
 exports.LoginPage = class LoginPage {
 
     constructor(page) {
