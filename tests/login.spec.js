@@ -1,4 +1,6 @@
 import { test, expect } from '@playwright/test';
+
+// to import test from a different folder 
 import { LoginPage } from '../Pages/login';
 
 
